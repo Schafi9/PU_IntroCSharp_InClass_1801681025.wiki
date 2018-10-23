@@ -1,7 +1,7 @@
 Go back to your home page: [[Home|Home]]
 ***
 ### Hello from gidhub commands!
-
+***
   - ## Setting your email address for every repository on your computer
     - `git config --global user.email "email@example.com"`
 ***
